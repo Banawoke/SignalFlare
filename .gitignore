@@ -1,6 +1,5 @@
 node_modules/
 .wrangler/
 dist/
-wrangler.jsonc
 .dev.vars
 *.log

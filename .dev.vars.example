@@ -1,0 +1,17 @@
+# Required: strong random token used to authenticate incoming alerts (e.g. openssl rand -hex 32)
+AUTH_TOKEN=replace-with-a-random-token # Secret token for /alert, /ansible, /alertmanager (and fallback for /falco)
+
+# At least one notification output is required:
+DISCORD_WEBHOOK=https://discord.com/api/webhooks/YOUR_ID/YOUR_TOKEN # Full Discord webhook URL or id/token
+
+# Optional: dedicated token for /falco routes
+# FALCO_TOKEN=replace-with-another-random-token
+
+# Optional: additional notification outputs
+# SLACK_WEBHOOK_URL=https://hooks.slack.com/services/T000/B000/XXXX
+# TELEGRAM_BOT_TOKEN=123456789:ABCDEF...
+# TELEGRAM_CHAT_ID=-1001234567890
+# NTFY_URL=https://ntfy.sh/your-topic
+# NTFY_TOKEN=tk_your_optional_token
+# GENERIC_WEBHOOK_URL=https://hooks.example.com/alerts
+# GENERIC_WEBHOOK_TOKEN=optional-bearer-token

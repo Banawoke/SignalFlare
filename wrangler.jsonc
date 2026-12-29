@@ -4,7 +4,7 @@
   "compatibility_date": "2026-12-29",
   "workers_dev": true,
   "preview_urls": false,
-  // Optional: attach a custom domain
+  // Optional: attach a custom domain on a zone managed by Cloudflare DNS
   // "routes": [
   //   { "pattern": "notify.example.com", "custom_domain": true }
   // ],
