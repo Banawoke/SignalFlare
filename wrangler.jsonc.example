@@ -1,0 +1,15 @@
+{
+  "name": "signalflare",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-29",
+  "workers_dev": true,
+  "preview_urls": false,
+  // Optional: attach a custom domain
+  // "routes": [
+  //   { "pattern": "notify.example.com", "custom_domain": true }
+  // ],
+  "vars": {
+    "MIN_PRIORITY": "notice",
+    "INSTANCE_NAME": "signalflare"
+  }
+}
